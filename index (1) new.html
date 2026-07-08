@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK Silver Works — Exquisite Silver Articles Collection</title>
+<meta name="description" content="SK Silver Works — premium silver craftsmanship for timeless elegance. Chennai's trusted silver manufacturing unit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF6EE;
+    --bg-alt:#F1E9D8;
+    --ivory:#2E2820;
+    --ivory-dim:#7C7264;
+    --silver:#9A968A;
+    --silver-bright:#211C15;
+    --wine:#7A1230;
+    --wine-bright:#A81C42;
+    --hairline:rgba(46,40,32,0.16);
+    --gap:clamp(1.5rem,4vw,4rem);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ivory);
+    font-family:'Jost',sans-serif;
+    font-weight:300;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    letter-spacing:0.01em;
+    color:var(--silver-bright);
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:0.32em;
+    font-size:0.7rem;
+    color:var(--wine-bright);
+    font-weight:500;
+  }
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 var(--gap);
+  }
+
+  /* ---- polish line, the signature element ---- */
+  .polish-line{
+    position:relative;
+    height:1px;
+    width:100%;
+    background:var(--hairline);
+    overflow:hidden;
+  }
+  .polish-line::after{
+    content:'';
+    position:absolute;
+    top:0;left:-30%;
+    height:100%;
+    width:30%;
+    background:linear-gradient(90deg,transparent,var(--silver-bright),transparent);
+    animation:sweep 5s ease-in-out infinite;
+    opacity:0.9;
+  }
+  @keyframes sweep{
+    0%{left:-30%;}
+    45%{left:110%;}
+    100%{left:110%;}
+  }
+
+  /* ---- header ---- */
+  header{
+    position:fixed;top:0;left:0;right:0;
+    z-index:50;
+    background:rgba(250,246,238,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--hairline);
+  }
+  .nav-row{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:1.1rem var(--gap);
+  }
+  .brand{
+    font-family:'Cormorant Garamond',serif;
+    font-size:1.9rem;
+    letter-spacing:0.06em;
+    color:var(--silver-bright);
+    font-weight:600;
+  }
+  .brand span{color:var(--wine-bright);}
+  nav ul{
+    list-style:none;
+    display:flex;
+    gap:2.4rem;
+  }
+  nav a{
+    font-size:0.82rem;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    color:var(--ivory-dim);
+    position:relative;
+    padding-bottom:4px;
+  }
+  nav a::after{
+    content:'';
+    position:absolute;left:0;bottom:0;
+    width:0;height:1px;
+    background:var(--wine-bright);
+    transition:width 0.35s ease;
+  }
+  nav a:hover{color:var(--silver-bright);}
+  nav a:hover::after{width:100%;}
+  .header-actions{display:flex;align-items:center;gap:1.4rem;}
+  .phone-link{
+    font-size:0.82rem;
+    letter-spacing:0.06em;
+    color:var(--ivory-dim);
+    white-space:nowrap;
+  }
+  .btn{
+    display:inline-block;
+    padding:0.75rem 1.6rem;
+    border:1px solid var(--wine-bright);
+    color:var(--silver-bright);
+    text-transform:uppercase;
+    font-size:0.75rem;
+    letter-spacing:0.16em;
+    transition:background 0.35s ease,color 0.35s ease;
+    white-space:nowrap;
+  }
+  .btn:hover{background:var(--wine-bright);color:var(--bg);}
+  .btn.solid{background:var(--wine-bright);color:var(--bg);border-color:var(--wine-bright);}
+  .btn.solid:hover{background:transparent;color:var(--silver-bright);}
+  .menu-toggle{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    background:none;border:none;cursor:pointer;
+  }
+  .menu-toggle span{width:24px;height:1px;background:var(--silver-bright);}
+
+  /* ---- hero ---- */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding-top:6rem;
+  }
+  .hero-bg{
+    position:absolute;inset:0;
+    background-image:url('https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/05.jpg/:/rs=h:1200,cg:true,m');
+    background-size:cover;
+    background-position:center 30%;
+    opacity:0.55;
+    filter:grayscale(15%) contrast(1.02) brightness(1.08);
+  }
+  .hero-bg::after{
+    content:'';
+    position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(250,246,238,0.35) 0%,rgba(250,246,238,0.65) 55%,var(--bg) 100%);
+  }
+  .hero-content{
+    position:relative;
+    z-index:2;
+    max-width:760px;
+    margin:0 var(--gap);
+  }
+  .hero-content .eyebrow{margin-bottom:1.4rem;display:block;}
+  .hero-content h1{
+    font-size:clamp(2.6rem,6vw,5rem);
+    line-height:1.04;
+    font-style:italic;
+    font-weight:500;
+    margin-bottom:1.6rem;
+  }
+  .hero-content h1 em{
+    font-style:normal;
+    color:var(--wine-bright);
+  }
+  .hero-content p.lede{
+    font-size:1.05rem;
+    color:var(--ivory-dim);
+    max-width:480px;
+    margin-bottom:2.4rem;
+  }
+  .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;}
+
+  /* ---- sections ---- */
+  section{padding:6.5rem 0;position:relative;}
+  .section-head{
+    max-width:640px;
+    margin-bottom:3.5rem;
+  }
+  .section-head .eyebrow{margin-bottom:1rem;display:block;}
+  .section-head h2{font-size:clamp(2rem,4vw,3rem);font-style:italic;}
+
+  /* ---- about ---- */
+  .about-grid{
+    display:grid;
+    grid-template-columns:0.85fr 1.15fr;
+    gap:var(--gap);
+    align-items:center;
+  }
+  .about-frame{
+    position:relative;
+    border-radius:50% 50% 46% 54%/58% 54% 46% 42%;
+    overflow:hidden;
+    border:1px solid var(--hairline);
+    aspect-ratio:1/1.06;
+  }
+  .about-frame img{
+    width:100%;height:100%;object-fit:cover;
+    filter:sepia(8%) saturate(85%);
+  }
+  .about-text p{color:var(--ivory-dim);margin-bottom:1.2rem;max-width:52ch;}
+  .about-text p:first-of-type{color:var(--ivory);font-size:1.1rem;}
+  .stat-row{
+    display:flex;
+    gap:2.5rem;
+    margin-top:2.2rem;
+    flex-wrap:wrap;
+  }
+  .stat b{
+    display:block;
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.2rem;
+    color:var(--wine-bright);
+    font-weight:500;
+  }
+  .stat span{
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:0.12em;
+    color:var(--ivory-dim);
+  }
+
+
+  /* ---- collection grid with images ---- */
+  .collection-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:2rem;
+    margin-top:1rem;
+  }
+  .piece{
+    background:#fff;
+    border:1px solid var(--hairline);
+    border-radius:4px;
+    overflow:hidden;
+    transition:box-shadow 0.35s ease, transform 0.35s ease;
+    display:flex;
+    flex-direction:column;
+  }
+  .piece:hover{
+    box-shadow:0 12px 40px rgba(46,40,32,0.13);
+    transform:translateY(-4px);
+  }
+  .piece-img-wrap{
+    position:relative;
+    overflow:hidden;
+    aspect-ratio:3/4;
+    background:#f5f0e8;
+  }
+  .piece-img-wrap img{
+    width:100%;height:100%;
+    object-fit:cover;
+    transition:transform 0.55s ease;
+    filter:sepia(5%) saturate(90%);
+  }
+  .piece:hover .piece-img-wrap img{transform:scale(1.04);}
+  .piece-tag{
+    position:absolute;top:14px;left:14px;
+    background:rgba(250,246,238,0.92);
+    backdrop-filter:blur(6px);
+    font-size:0.64rem;
+    text-transform:uppercase;
+    letter-spacing:0.22em;
+    color:var(--wine-bright);
+    padding:0.3rem 0.7rem;
+    border:1px solid rgba(168,28,66,0.2);
+    font-weight:500;
+  }
+  .piece-body{
+    padding:1.4rem 1.4rem 1.6rem;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    gap:0.5rem;
+  }
+  .piece-body .num{
+    font-size:0.65rem;
+    letter-spacing:0.18em;
+    color:var(--silver);
+    text-transform:uppercase;
+  }
+  .piece-body h3{
+    font-size:1.35rem;
+    font-style:italic;
+    color:var(--silver-bright);
+    margin:0;
+  }
+  .piece-body p{
+    font-size:0.83rem;
+    color:var(--ivory-dim);
+    line-height:1.6;
+    flex:1;
+  }
+  .piece-body .btn{
+    margin-top:0.8rem;
+    align-self:flex-start;
+    font-size:0.72rem;
+    padding:0.6rem 1.3rem;
+  }
+
+  /* ---- reviews ---- */
+  .reviews-track{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:var(--gap);
+  }
+  .review-card{
+    border-top:1px solid var(--hairline);
+    padding-top:1.6rem;
+  }
+  .review-card .stars{color:var(--wine-bright);font-size:0.95rem;letter-spacing:0.2em;margin-bottom:1rem;}
+  .review-card p{color:var(--ivory-dim);font-size:0.96rem;margin-bottom:1.4rem;}
+  .review-card .who{
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    color:var(--silver-bright);
+  }
+
+  /* ---- contact ---- */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:var(--gap);
+  }
+  .info-block{margin-bottom:1.8rem;}
+  .info-block .label{
+    font-size:0.68rem;text-transform:uppercase;letter-spacing:0.16em;
+    color:var(--wine-bright);margin-bottom:0.5rem;display:block;
+  }
+  .info-block p{color:var(--ivory-dim);}
+  .hours-table{width:100%;border-collapse:collapse;margin-top:0.4rem;}
+  .hours-table td{padding:0.4rem 0;color:var(--ivory-dim);border-bottom:1px solid var(--hairline);font-size:0.9rem;}
+  .map-frame{
+    border:1px solid var(--hairline);
+    min-height:340px;
+    position:relative;
+    overflow:hidden;
+  }
+  .map-frame iframe{width:100%;height:100%;min-height:340px;filter:grayscale(35%) contrast(95%) brightness(1.02);border:0;}
+
+  /* ---- newsletter ---- */
+  .newsletter{
+    background:var(--bg-alt);
+    border-top:1px solid var(--hairline);
+    border-bottom:1px solid var(--hairline);
+    padding:4.5rem 0;
+    text-align:center;
+  }
+  .newsletter h2{font-size:1.9rem;font-style:italic;margin-bottom:0.7rem;}
+  .newsletter p{color:var(--ivory-dim);margin-bottom:2rem;}
+  .newsletter form{
+    display:flex;
+    justify-content:center;
+    gap:0.8rem;
+    max-width:460px;
+    margin:0 auto;
+    flex-wrap:wrap;
+  }
+  .newsletter input{
+    flex:1;
+    min-width:220px;
+    background:transparent;
+    border:1px solid var(--hairline);
+    padding:0.85rem 1.1rem;
+    color:var(--ivory);
+    font-family:'Jost',sans-serif;
+  }
+  .newsletter input:focus{outline:1px solid var(--wine-bright);border-color:var(--wine-bright);}
+  .newsletter input::placeholder{color:var(--ivory-dim);}
+
+  /* ---- footer ---- */
+  footer{padding:3rem 0 2rem;}
+  .footer-row{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;
+  }
+  .footer-row p{font-size:0.78rem;color:var(--ivory-dim);}
+  .footer-brand{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--silver-bright);}
+
+  /* ---- reveal on scroll ---- */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity 0.8s ease,transform 0.8s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media (prefers-reduced-motion:reduce){
+    .polish-line::after{animation:none;}
+    .reveal{opacity:1;transform:none;transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  @media (max-width:920px){
+    nav,.header-actions .phone-link,.header-actions .btn{display:none;}
+    .menu-toggle{display:flex;}
+    .about-grid,.contact-grid{grid-template-columns:1fr;}
+    .collection-grid{grid-template-columns:repeat(2,1fr);}
+    .reviews-track{grid-template-columns:1fr;}
+    nav.open{
+      display:flex;position:fixed;top:64px;left:0;right:0;
+      background:var(--bg);
+      flex-direction:column;
+      padding:2rem var(--gap);
+      border-bottom:1px solid var(--hairline);
+    }
+    nav.open ul{flex-direction:column;gap:1.4rem;}
+  }
+
+  /* ---- logo ---- */
+  .brand-logo{
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+  }
+  .logo-img{
+    height:52px;
+    width:auto;
+    display:block;
+    object-fit:contain;
+  }
+  .footer-logo-img{
+    height:44px;
+    width:auto;
+    display:block;
+    object-fit:contain;
+    opacity:0.9;
+  }
+  .footer-logo-img:hover{ opacity:1; }
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-row">
+    <a href="#top" class="brand">SK <span>Silver</span> Works</a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">Heritage</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+916382684366">+91 63826 84366</a>
+      <a class="btn solid" href="https://wa.me/916382684366" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="polish-line"></div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="eyebrow">Chennai · Est. Craftsmanship</span>
+      <h1>Exquisite silver, <em>shaped by hand</em>, made to last generations.</h1>
+      <p class="lede">SK Silver Works is a Chennai silver manufacturing unit where traditional artistry meets modern precision — premium silver craftsmanship for timeless elegance.</p>
+      <div class="hero-ctas">
+        <a href="#collection" class="btn solid">Explore the Collection</a>
+        <a href="https://wa.me/916382684366" target="_blank" rel="noopener" class="btn">Message on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-frame reveal">
+        <img src="https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/blob-3689238.png/:/cr=t:8.38%25,l:9.53%25,w:76.92%25,h:43.53%25/rs=w:700,h:700,cg:true,m" alt="Silver craftsmanship at SK Silver Works" loading="lazy">
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">Our Heritage</span>
+        <h2 style="margin:0.8rem 0 1.4rem;">Every piece carries a story of hand and hammer.</h2>
+        <p>SK Silver Works is a renowned silver manufacturing unit committed to excellence in craftsmanship. We specialise in creating high-quality silver products that reflect traditional artistry combined with modern technique.</p>
+        <p>From temple jewellery to everyday adornments, each article is finished by hand in our Vyasarpadi workshop before it reaches you.</p>
+        <div class="stat-row">
+          <div class="stat"><b>925</b><span>Sterling Purity</span></div>
+          <div class="stat"><b>10+</b><span>Silver Categories</span></div>
+          <div class="stat"><b>100%</b><span>Handfinished</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">The Collection</span>
+        <h2>Exquisite silver jewellery, category by category.</h2>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="collection-grid reveal" id="collectionGrid"></div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Testimonials</span>
+        <h2>Jewelry that shines — in words from our customers.</h2>
+      </div>
+      <div class="reviews-track">
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The finishing on my silver anklets is beautiful — clean, even, and exactly the traditional style I wanted."</p>
+          <div class="who">Priya R.</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Ordered a set of silver coins for a housewarming. Quality felt genuinely premium and the purity was certified."</p>
+          <div class="who">Arun K.</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Quick response on WhatsApp and the bangles were ready faster than I expected. Will be back for more."</p>
+          <div class="who">Meena S.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="newsletter">
+    <div class="wrap">
+      <h2>Keep in touch</h2>
+      <p>Sign up for our newsletter and get 10% off your first purchase.</p>
+      <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Signed up ✓';">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit" class="btn solid">Sign up</button>
+      </form>
+    </div>
+  </div>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Visit / Contact</span>
+        <h2>Better yet, see us in person.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="info-block">
+            <span class="label">Address</span>
+            <p>Old No. 384, New No. 47, Thiruvalluvar Street, Periyar Nagar,<br>Vyasarpadi, Chennai, TN 600039</p>
+          </div>
+          <div class="info-block">
+            <span class="label">Phone</span>
+            <p><a href="tel:+916382684366">+91 63826 84366</a></p>
+          </div>
+          <div class="info-block">
+            <span class="label">Hours</span>
+            <table class="hours-table">
+              <tr><td>Monday – Sunday</td><td style="text-align:right;">09:00 am – 10:00 pm</td></tr>
+            </table>
+          </div>
+          <a class="btn solid" href="https://wa.me/916382684366" target="_blank" rel="noopener">Message us on WhatsApp</a>
+        </div>
+        <div class="map-frame reveal">
+          <iframe src="https://maps.google.com/maps?q=Thiruvalluvar%20Street%2C%20Periyar%20Nagar%2C%20Vyasarpadi%2C%20Chennai%2C%20TN%20600039&output=embed" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="polish-line" style="margin-bottom:2rem;"></div>
+  <div class="wrap footer-row">
+    <a href="#top" class="brand-logo">
+      <span style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--silver-bright);">SK Silver Works</span>
+    </a>
+    <p>Copyright © 2026 SK Silver Works — All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('nav');
+  toggle.addEventListener('click', () => nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+
+  const products = [
+    {
+      img: 'https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/05.jpg/:/rs=h:600,cg:true,m',
+      name: 'Kamakshi Lamp',
+      desc: 'Ornate Goddess Lakshmi oil lamp with intricate peacock motifs — perfect for pooja & gifting.',
+      tag: 'Pooja Articles'
+    },
+    {
+      img: 'https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/blob-3689238.png/:/rs=w:600,h:600,cg:true,m',
+      name: 'Ganesha Idol',
+      desc: 'Handcrafted sterling silver seated Ganesha with fine detailed relief work on an engraved base.',
+      tag: 'Idols'
+    },
+    {
+      img: 'https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/05.jpg/:/rs=h:600,cg:true,m',
+      name: 'Antique Bowl',
+      desc: 'Wide silver bowl with embossed deity panel work — ideal for prasad, annadanam & ceremonies.',
+      tag: 'Silverware'
+    },
+    {
+      img: 'https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/05.jpg/:/rs=h:600,cg:true,m',
+      name: 'Peacock Kuthu Vilakku',
+      desc: 'Pair of tall silver standing lamps with peacock finials and lotus-engraved pillars.',
+      tag: 'Lamps'
+    },
+    {
+      img: 'https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/05.jpg/:/rs=h:600,cg:true,m',
+      name: 'Sangu Vilakku Pair',
+      desc: 'Elegant classical pair of silver diyas with traditional turned stem and graceful top ornament.',
+      tag: 'Lamps'
+    },
+    {
+      img: 'https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/05.jpg/:/rs=h:600,cg:true,m',
+      name: 'Sri Yantra Peetam',
+      desc: 'Silver Sri Yantra peetam — sacred geometric worship platform with decorative scalloped edges.',
+      tag: 'Pooja Articles'
+    },
+    {
+      img: 'https://img1.wsimg.com/isteam/ip/8a089643-e746-4c67-b866-b79607d95417/05.jpg/:/rs=h:600,cg:true,m',
+      name: 'Panchapatra',
+      desc: 'Silver tumbler with etched Krishna motif paired with an ornate long-handled spoon for rituals.',
+      tag: 'Silverware'
+    }
+  ];
+
+  const grid = document.getElementById('collectionGrid');
+  if (grid) {
+    products.forEach((p, i) => {
+      const div = document.createElement('div');
+      div.className = 'piece reveal';
+      const num = String(i + 1).padStart(2, '0');
+      const waLink = 'https://wa.me/916382684366?text=' + encodeURIComponent('I am interested in ' + p.name);
+
+      const imgWrap = document.createElement('div');
+      imgWrap.className = 'piece-img-wrap';
+
+      const img = document.createElement('img');
+      img.src = p.img;
+      img.alt = p.name;
+      img.loading = 'lazy';
+
+      const tag = document.createElement('span');
+      tag.className = 'piece-tag';
+      tag.textContent = p.tag;
+
+      imgWrap.appendChild(img);
+      imgWrap.appendChild(tag);
+
+      const body = document.createElement('div');
+      body.className = 'piece-body';
+      body.innerHTML =
+        '<span class="num">' + num + '</span>' +
+        '<h3></h3>' +
+        '<p></p>' +
+        '<a class="btn" target="_blank" rel="noopener">Enquire</a>';
+
+      body.querySelector('h3').textContent = p.name;
+      body.querySelector('p').textContent = p.desc;
+      const link = body.querySelector('a');
+      link.href = waLink;
+
+      div.appendChild(imgWrap);
+      div.appendChild(body);
+      grid.appendChild(div);
+    });
+  }
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+
+</body>
+</html>
